@@ -37,9 +37,9 @@ Critério 2: O aluno deve ter menos de 3 livros emprestados.
 
 ###Estória 5 - Consulta ao Acervo
 
-Com um [Funcionário]  
+Com um [Usuário]  
 Eu preciso [fazer uma consulta]  
-Para que eu possa [garantir que os livros sejam emprestados]  
+Para que eu possa [encontrar livros]  
 
 **Critérios de aceitação**  
 Critério 1: 
