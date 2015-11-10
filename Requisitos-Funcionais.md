@@ -32,7 +32,7 @@ Eu preciso [realizar um novo empréstimo]
 Para que eu possa [garantir que os livros sejam emprestados]  
 
 **Critérios de aceitação**  
-Critério 1: Para que um empréstimo seja feito é necessário que sejam informados: código, nome e editora.
+Critério 1: Para que um empréstimo seja feito é necessário que sejam informados: código, nome e editora.  
 Critério 2: O aluno deve ter menos de 3 livros emprestados.
 
 ###Estória 5 - Consulta ao Acervo
