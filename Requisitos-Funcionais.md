@@ -42,4 +42,4 @@ Eu preciso [fazer uma consulta]
 Para que eu possa [garantir que os livros sejam emprestados]  
 
 **Critérios de aceitação**  
-Critério 1: Para que um livro seja cadastrado é necessário que sejam informados: data de entrega, código do livro, matrícula do aluno e CPF do funcionário.
+Critério 1: 
