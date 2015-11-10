@@ -37,9 +37,9 @@ Critério 2: O aluno deve ter menos de 3 livros emprestados.
 
 ###Estória 5 - Consulta ao Acervo
 
-Com um [Usuário]  
-Eu preciso [fazer uma consulta]  
-Para que eu possa [encontrar livros]  
+Com um [Gestor da biblioteca, funcionário, aluno]  
+Eu preciso [consultar o acervo]  
+Para que eu possa [verificar a disponibilidade de um livro]  
 
 **Critérios de aceitação**  
-Critério 1: 
+Critério 1: Para que o acervo seja consultado é necessário que sejam informados o nome do livro ou editora.
