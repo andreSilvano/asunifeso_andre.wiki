@@ -27,17 +27,18 @@ Critério 1: Para que um funcionário seja cadastrado é necessário que sejam i
 
 ###Estória 4 - Realização do Empréstimo
 
-Com um [Gestor da biblioteca]  
+Com um [Funcionário]  
 Eu preciso [realizar um novo empréstimo]  
 Para que eu possa [garantir que os livros sejam emprestados]  
 
 **Critérios de aceitação**  
 Critério 1: Para que um empréstimo seja feito é necessário que sejam informados: código, nome e editora.
+Critério 2: O aluno deve ter menos de 3 livros emprestados.
 
 ###Estória 5 - Consulta ao Acervo
 
-Com um [Gestor da biblioteca]  
-Eu preciso [cadastrar um novo livro]  
+Com um [Funcionário]  
+Eu preciso [fazer uma consulta]  
 Para que eu possa [garantir que os livros sejam emprestados]  
 
 **Critérios de aceitação**  
